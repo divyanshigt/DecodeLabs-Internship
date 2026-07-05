@@ -1,14 +1,12 @@
 import streamlit as st
 from groq import Groq
 from dotenv import load_dotenv
-import os
 
 load_dotenv()
-
+import os
 client = Groq(
     api_key=os.getenv("GROQ_API_KEY")
 )
-
 st.set_page_config(
     page_title="AI Chatbot with Memory",
     page_icon="🤖"
